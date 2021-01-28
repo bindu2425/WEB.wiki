@@ -30,3 +30,5 @@ Add the notifications icon and your image in the corner of the page and the rece
 ![](https://user-images.githubusercontent.com/66789332/106196598-a0e29980-61d7-11eb-8c4e-468defcef9d5.png)
 ![](https://user-images.githubusercontent.com/66789332/106196585-9de7a900-61d7-11eb-9c63-c4f361b25bdb.png)
 
+## Video Link :
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=62b7d8e1-0fd1-40c2-9fe2-acbe015be37b
