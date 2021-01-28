@@ -2,19 +2,19 @@
 ## In Class Programming (ICP):HTML 
 ### Task1.Create an HTML document named "index.html".
 The page should contain 
-•paragraphs
-•Headings
-•unordered list
-•ordered list
-•at least two div & span elements
-•at least four block and inline elements
-•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
-•any relevant video/YouTube video. The video should have controls like play, pause, etc.
+* •paragraphs
+* •Headings
+* •unordered list
+* •ordered list
+* •at least two div & span elements
+* •at least four block and inline elements
+* •images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
+* •any relevant video/YouTube video. The video should have controls like play, pause, etc.
 ![](https://user-images.githubusercontent.com/66789332/106196599-a17b3000-61d7-11eb-9afd-2c38b0ebc883.png)
 ![](https://user-images.githubusercontent.com/66789332/106196602-a213c680-61d7-11eb-9853-dde5e1427fc5.png)
 ![](https://user-images.githubusercontent.com/66789332/106196604-a213c680-61d7-11eb-86c8-cfe894dcccf8.png)
 ![](https://user-images.githubusercontent.com/66789332/106196579-9c1de580-61d7-11eb-82fa-ea36d3029394.png)
-### CSS Task
+### CSS: Task 2
 Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 ![](https://user-images.githubusercontent.com/66789332/106196588-9de7a900-61d7-11eb-990f-71515151ee89.png)
 ![](https://user-images.githubusercontent.com/66789332/106196589-9e803f80-61d7-11eb-965f-0e508f7c44be.png)
