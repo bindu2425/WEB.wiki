@@ -1,8 +1,8 @@
 # Web_Lesson3: Bootstrap, JavaScript
 ## In Class Programming (ICP):
 ### 1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)
-* 1. Build the game of rock paper scissors using JavaScript
-* 1. A basic UIwill be necessary
+*  Build the game of rock paper scissors using JavaScript
+*  A basic UIwill be necessary
 ![](https://user-images.githubusercontent.com/66789332/106837826-c866b580-6660-11eb-8b9a-1659016b7562.png)
 ![](https://user-images.githubusercontent.com/66789332/106837827-c8ff4c00-6660-11eb-9fb1-35cce34992dc.png)
 ![](https://user-images.githubusercontent.com/66789332/106837828-c8ff4c00-6660-11eb-8d49-cf8bedf287a5.png)
