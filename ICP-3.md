@@ -19,3 +19,6 @@
 ![](https://user-images.githubusercontent.com/66789332/106837837-ca307900-6660-11eb-9fa7-9651221ea900.png)
 ![](https://user-images.githubusercontent.com/66789332/106837832-c997e280-6660-11eb-91a8-2c9754276afe.png)
 ![](https://user-images.githubusercontent.com/66789332/106837838-ca307900-6660-11eb-82af-2b7fe0619a39.png)
+
+### Video : 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e6591fc8-6cab-4507-b9ee-acc5003721c4
