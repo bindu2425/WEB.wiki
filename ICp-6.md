@@ -1,6 +1,8 @@
 # Web_Lesson 6: REST APIs with Angular
-## 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
-## 2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API)
+## Tasks :- 
+###  1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
+###  2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API)
+# Code:- 
 ![](https://user-images.githubusercontent.com/66789332/109081470-f7a09d80-76c7-11eb-88f6-3d770d4d1a45.png)
 ![](https://user-images.githubusercontent.com/66789332/109081452-f5d6da00-76c7-11eb-8d27-a21c68e90ada.png)
 ![](https://user-images.githubusercontent.com/66789332/109081455-f5d6da00-76c7-11eb-8b8e-573349e0d437.png)
