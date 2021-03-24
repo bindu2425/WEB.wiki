@@ -28,3 +28,6 @@
 ![](https://user-images.githubusercontent.com/66789332/112307405-e74ff400-8c6e-11eb-85c2-582785ed48a8.png)
 ## If we press the summary button, it displays the order summary and in that page there is also one more button to get back to the order. if we press that button, we will be back to our order.
 ![](https://user-images.githubusercontent.com/66789332/112307408-e74ff400-8c6e-11eb-9b7a-11cf5f14db05.png)
+
+# Video Link : 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=46b305e3-5beb-4280-a8ba-acf500cd7037
