@@ -18,7 +18,23 @@ SQLite, Firebase,and CRUD operations in both databases
 * Add  the following functionalities to the app:
 •Log out
 •Delete feature
-###  SQLite is a database management system, and this ICP covers the fundamentals of using it. The basic source code has been provided, and features like Delete and Update must be introduced. There are two sides of this program: one for the employer and one for the employee. The Employer's details include the company name, description, and founding date, while the Employee's details include their name, title, and position.
+###SQLite is a database management system, and this ICP covers the fundamentals of using it. The basic source code has been provided, and features like Delete and Update must be introduced. There are two sides of this program: one for the employer and one for the employee. The Employer's details include the company name, description, and founding date, while the Employee's details include their name, title, and position.
+## Code :
+![](https://user-images.githubusercontent.com/66789332/115659536-4d787700-a300-11eb-9e20-05fbbf3bec49.png)
+![](https://user-images.githubusercontent.com/66789332/115659540-4e110d80-a300-11eb-95ed-a9cb908f5814.png)
+## Output : 
+* Employer Activity
+![](https://user-images.githubusercontent.com/66789332/115659543-4ea9a400-a300-11eb-88ae-0d10769b723b.png)
+![](https://user-images.githubusercontent.com/66789332/115659555-52d5c180-a300-11eb-9b80-1783131d68ab.png)
+![](https://user-images.githubusercontent.com/66789332/115659551-4fdad100-a300-11eb-8c4b-d5241cd564d6.png)
+* Search option : 
+![](https://user-images.githubusercontent.com/66789332/115659520-4a7d8680-a300-11eb-8419-e759d068bcda.png)
+* Employee Activity
+![](https://user-images.githubusercontent.com/66789332/115659525-4b161d00-a300-11eb-985c-9447d09cefd5.png)
+![](https://user-images.githubusercontent.com/66789332/115659527-4baeb380-a300-11eb-98cd-e90bd9efa478.png)
+![](https://user-images.githubusercontent.com/66789332/115659530-4baeb380-a300-11eb-86f1-730e0ae741c3.png)
+* Search Option:
+![](https://user-images.githubusercontent.com/66789332/115659532-4c474a00-a300-11eb-8cd6-c83177f77258.png)
 
 
 
