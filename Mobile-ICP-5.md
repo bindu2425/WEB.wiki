@@ -18,7 +18,7 @@ SQLite, Firebase,and CRUD operations in both databases
 * Add  the following functionalities to the app:
 •Log out
 •Delete feature
-## SQLite is a database management system, and this ICP covers the fundamentals of using it. The basic source code has been provided, and features like Delete and Update must be introduced. There are two sides of this program: one for the employer and one for the employee. The Employer's details include the company name, description, and founding date, while the Employee's details include their name, title, and position.
+###  SQLite is a database management system, and this ICP covers the fundamentals of using it. The basic source code has been provided, and features like Delete and Update must be introduced. There are two sides of this program: one for the employer and one for the employee. The Employer's details include the company name, description, and founding date, while the Employee's details include their name, title, and position.
 
 
 
